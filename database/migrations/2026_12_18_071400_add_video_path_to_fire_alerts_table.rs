@@ -1,0 +1,9 @@
+use laravel::db::Transaction;
+
+pub async fn migrate(tx: &mut Transaction<'_>) -> laravel::Result<()> {
+    tx.schema()
+        .alter("fire_alerts", |table| {
+            table.string("video_path").nullable();
+        })
+        .await
+}

@@ -1,0 +1,32 @@
+{
+    "name": "FireWatch AI - Sistem Monitoring Deteksi Api",
+    "short_name": "FireWatch AI",
+    "description": "Deteksi api dan asap real-time berbasis YOLOv8 dengan alert suara, Telegram, WhatsApp, dan audit bukti digital.",
+    "start_url": "/dashboard",
+    "scope": "/",
+    "display": "standalone",
+    "orientation": "any",
+    "background_color": "#DC2626",
+    "theme_color": "#DC2626",
+    "lang": "id",
+    "icons": [
+        {
+            "src": "/icons/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/icons/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/icons/icon-maskable.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

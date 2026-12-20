@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="csrf-token" content="{{ csrf_token() }}">
+        <meta name="theme-color" content="#DC2626">
+        <meta name="apple-mobile-web-app-capable" content="yes">
+        <meta name="apple-mobile-web-app-title" content="FireWatch AI">
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=sentinel-a1">
+        <link rel="icon" href="/favicon.ico?v=sentinel-a1" sizes="any">
+        <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png?v=sentinel-a1">
+        <link rel="manifest" href="/manifest.webmanifest">
+        <link rel="apple-touch-icon" href="/icons/icon-192.png?v=sentinel-a1">
+        <script>
+            (function () {
+                try {
+                    var saved = localStorage.getItem('firewatch-theme');
+                    var useDark =
+                        saved === 'dark' ||
+                        (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+                    if (useDark) {
+                        document.documentElement.classList.add('dark');
+                    } else {
+                        document.documentElement.classList.remove('dark');
+                    }
+                } catch (e) {}
+            })();
+        </script>
+        <link rel="preconnect" href="https://fonts.bunny.net">
+        <link rel="stylesheet" href="https://fonts.bunny.net/css?family=inter:400,500,600,700|jetbrains-mono:400,500,600">
+
+        {{ vite_react_refresh() }}
+        {{ vite("resources/js/app.tsx", "resources/js/pages/" ~ page.component ~ ".tsx") }}
+        {{ inertia_head }}
+    </head>
+    <body class="antialiased">
+        {{ inertia }}
+    </body>
+</html>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="FireWatch AI">
+  <title>FireWatch AI</title>
+  <rect x="4" y="4" width="248" height="248" rx="52" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="8"/>
+  <g transform="translate(26 26) scale(0.797)">
+    <path fill="#991B1B" d="M 24 148 V 56 L 56 24 H 148 V 60 H 72 L 60 72 V 148 Z"/>
+    <path fill="#991B1B" d="M 232 108 V 200 L 200 232 H 108 V 196 H 184 L 196 184 V 108 Z"/>
+    <path fill="#DC2626" fill-rule="evenodd" d="M 134 62 L 176 125 V 158 L 146 188 H 110 L 80 158 V 126 L 104 102 L 116 114 L 134 62 Z M 128 118 L 106 146 L 128 174 L 150 146 Z"/>
+  </g>
+</svg>
